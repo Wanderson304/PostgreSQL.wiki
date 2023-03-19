@@ -7,4 +7,6 @@
 [DBA PostgreSQL Pleno - Linux, Windows e Azure](https://www.udemy.com/course/curso-dba-postgresql-administracao-linux/) <br>
 [DBA PostgreSQL Seniôr](https://fabridata.com/curso-postresql-senior-preparatorio-prova-de-certificacao-oficial/) <br> 
 
+Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
+
 **Outros**
