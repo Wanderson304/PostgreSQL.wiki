@@ -1,3 +1,3 @@
 **Conexão remota**
 
-[Como se conectar remotamente ao PostgreSQL](https://www.homehost.com.br/blog/tutoriais/postgresql/como-se-conectar-remotamente-ao-postgresql/) <br>
+[Conectando a um banco de dados PostgreSQL pelo pgAdmin](https://brasilcloud.com.br/tutorial/como-acessar-banco-de-dados-postgresql-usando-pgadmin/) <br>
