@@ -39,6 +39,8 @@ Reinicie os serviço do postgres <br>
 
 Veja os status do serviço <br>
 
-systemctl status postgresql <br>
+- systemctl status postgresql <br>
+
+**Se o serviço esta UP então a conexão remota está liberada** <br>
 
 
