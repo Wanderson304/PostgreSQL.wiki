@@ -12,3 +12,5 @@
 Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
 **Outros**
+
+[Guia Completo PostgreSQL - DDL use o PSQL como um DBA para deletar um Database com o comando DROP.](https://www.youtube.com/watch?v=Qcs2pE0YaIo&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0&index=7) <br>
