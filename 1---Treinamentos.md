@@ -1,5 +1,7 @@
 **Treinamentos**
 
+[Doc POstgreSQL Tutorial](https://www.postgresqltutorial.com/postgresql-tutorial/postgresql-inner-join/) <br>
+
 [Guia Completo PostgreSQL do Básico ao Avançado ](https://www.youtube.com/watch?v=Wmg_JfwkODU&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0) - Aula 09 - ...<br>
 [PostgreSQL - Como Programar](https://www.youtube.com/playlist?list=PLHCyLhqWSaHDHOCJycIf4FHSU6-IMCxuN) - [[Foque na parte de programação]] <br>
 [Administração e otimização do banco](https://www.alura.com.br/curso-online-postgresql-administracao-otimizacao) <br>
