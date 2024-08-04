@@ -9,7 +9,7 @@
 
 [DBA PostgreSQL com Linux AWS CentOS, Red Hat , Debian](https://www.udemy.com/course/aprenda-postgresql-12-on-linux-aws-centos-redhat-debian-ubuntu/?couponCode=2021PM25) <br>
 [PostgreSQL - Instale e Configure com CentOS/Red Hat & Debian](https://www.udemy.com/course/postgresql-instalar-configurar-e-conectar-aws-centos-debian-ubuntu/?couponCode=2021PM25) <br>
-[]() <br>
+[Banco de Dados e Linguagem SQL com PostgreSQL](https://www.udemy.com/course/banco-de-dados-sql-postgresql/?couponCode=2021PM25) <br>
 
 Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
