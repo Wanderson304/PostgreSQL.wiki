@@ -7,9 +7,9 @@
 [Administração e otimização do banco](https://www.alura.com.br/curso-online-postgresql-administracao-otimizacao) <br>
 [PostgreSQL Administração do básico ao avançado](https://www.udemy.com/course/postgresql-administracao-do-basico-ao-avancado/?utm_source=adwords-intl&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&utm_content=deal4584&utm_term=_._ag_118044111482_._kw__._ad_658167640796_._de_c_._dm__._pl__._ti_aud-669140681723%3Adsa-1131315795588_._li_1031811_._pd__._&gad_source=1&gclid=CjwKCAiA_OetBhAtEiwAPTeQZ3p1eAjTAkDkYszCvltrVfNRj5xr_57bv_86Po_4Zndnh6ScP6lSnBoCuZ4QAvD_BwE) <br>
 
-[DBA PostgreSQL Júnior](https://www.youtube.com/watch?v=oL9S992QlsU&list=PL5LSUz1yLSMjddsGHj9Af0KEcAVr37BmT) <br>
-[DBA PostgreSQL Pleno - Linux, Windows e Azure](https://www.udemy.com/course/curso-dba-postgresql-administracao-linux/) <br>
-[DBA PostgreSQL Seniôr](https://fabridata.com/curso-postresql-senior-preparatorio-prova-de-certificacao-oficial/) <br> 
+[DBA PostgreSQL com Linux AWS CentOS, Red Hat , Debian](https://www.udemy.com/course/aprenda-postgresql-12-on-linux-aws-centos-redhat-debian-ubuntu/?couponCode=2021PM25) <br>
+[PostgreSQL - Instale e Configure com CentOS/Red Hat & Debian](https://www.udemy.com/course/postgresql-instalar-configurar-e-conectar-aws-centos-debian-ubuntu/?couponCode=2021PM25) <br>
+[]() <br>
 
 Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
