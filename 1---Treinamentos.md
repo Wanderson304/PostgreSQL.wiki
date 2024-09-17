@@ -18,4 +18,5 @@ Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wand
 [Curso de PostgreSQL - Comandos básicos do utilitário psql](https://www.youtube.com/watch?v=Ft3F7wWA-x8&pp=ygUjY29tYW5kb3MgYWRtaW5pc3RyYcOnw6NvIHBvc3RncmVzcWw%3D) - [[TOP]]<br>
 [Curso de PostgreSQL - Comandos básicos do utilitário psql II](https://www.youtube.com/watch?v=Qcs2pE0YaIo&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0&index=7) <br>
 [Transações em Banco de Dados - Conceito ACID e Comandos em PostgreSQL - COMMIT, ROLLBACK e SAVEPOINT](https://www.youtube.com/watch?v=iFmL8Ys46Z0) <br>
+[Aprenda desenhar suas consultas SQL com Graphical Query Builder](https://www.youtube.com/watch?v=Lcoh-q5Euwo&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0&index=10) - [[TOP]]<br>
 
