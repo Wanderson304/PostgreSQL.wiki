@@ -15,7 +15,7 @@ Liberar a [[5432]] no firewall:
 - firewall-cmd --reload   <br>
 
 Validar se a posta está sendo usada <br>
-- netstat -a | grep5432  <br>
+- netstat -a | grep 5432  <br>
 
 Liberar o serviço do postgres no fireall <br>
 - firewall-cmd --add-service=postgresql  <br>
