@@ -8,10 +8,9 @@
 [PostgreSQL - Como Programar](https://www.youtube.com/watch?v=wh7yKZVx294&list=PLHCyLhqWSaHDHOCJycIf4FHSU6-IMCxuN) - [[Foque na parte de programação]] <br>
 [Banco de Dados e Linguagem SQL com PostgreSQL](https://www.udemy.com/course/banco-de-dados-sql-postgresql/?couponCode=2021PM25) <br>
 
-[Administração e otimização do banco](https://www.alura.com.br/curso-online-postgresql-administracao-otimizacao) <br>
 [Curso completo de PostgreSQL! Do Básico ao Avançado v2024!](https://www.udemy.com/course/curso-de-postgresql/?couponCode=2021PM25) <br>
 [DBA PostgreSQL com Linux AWS CentOS, Red Hat , Debian](https://www.udemy.com/course/aprenda-postgresql-12-on-linux-aws-centos-redhat-debian-ubuntu/?couponCode=2021PM25) <br>
-
+[PostgreSQL Replicação e HA do básico ao avançado](https://www.udemy.com/course/postgresql-replicacao-e-ha-do-basico-ao-avancado/?srsltid=AfmBOorlz1PZH67sJL0_A3IesuDxBEmbRS3-1PsqzFTTBHHPoLE6BqA3&couponCode=KEEPLEARNINGBR) <br>
 
 Associado a [**Gestao de Operação de Banco de Dados**](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki) <br>
 
