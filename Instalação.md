@@ -8,3 +8,12 @@
 **Desinstalação**
 
 [How to Uninstall PostgreSQL on CentOS](https://www.commandprompt.com/education/how-to-uninstall-postgresql-on-centos/#:~:text=To%20uninstall%20PostgreSQL%20from%20CentOS%2C%20execute%20the%20%E2%80%9Cyum%20remove%20postgresql,data%E2%80%9D%20command%20in%20the%20terminal.) <br>
+
+**Outros**
+
+Gereciar serviçço (Versão 17_:
+- systemctl start postgresql-17
+- systemctl stop postgresql-17
+- systemctl status postgresql-17
+
+
