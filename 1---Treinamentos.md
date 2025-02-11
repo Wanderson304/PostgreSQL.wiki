@@ -4,7 +4,7 @@
 [Doc PostgreSQL - Tutorial NEON](https://neon.tech/postgresql/tutorial) <br>
 
 [Tutorial obrigatório](https://www.hostinger.com.br/tutoriais/instalar-postgresql-centos) <br>
-[Guia Completo PostgreSQL do Básico ao Avançado ](https://www.youtube.com/watch?v=Wmg_JfwkODU&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0) - Aula 13 - 00:00<br>
+[Guia Completo PostgreSQL do Básico ao Avançado ](https://www.youtube.com/watch?v=Wmg_JfwkODU&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0) - Aula 15 - ...<br>
 [PostgreSQL - Como Programar](https://www.youtube.com/watch?v=wh7yKZVx294&list=PLHCyLhqWSaHDHOCJycIf4FHSU6-IMCxuN) - [[Foque na parte de programação]] <br>
 [Banco de Dados e Linguagem SQL com PostgreSQL](https://www.udemy.com/course/banco-de-dados-sql-postgresql/?couponCode=2021PM25) <br>
 
