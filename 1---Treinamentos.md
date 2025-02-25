@@ -5,7 +5,6 @@
 
 [Tutorial obrigatório](https://www.hostinger.com.br/tutoriais/instalar-postgresql-centos) <br>
 [Guia Completo PostgreSQL do Básico ao Avançado ](https://www.youtube.com/watch?v=Wmg_JfwkODU&list=PLDqAb8tE7SQZzMWvPG4PYevQAW1cDsbD0) - Aula 21 - ...<br>
-[PostgreSQL - Como Programar](https://www.youtube.com/watch?v=wh7yKZVx294&list=PLHCyLhqWSaHDHOCJycIf4FHSU6-IMCxuN) - [[Foque na parte de programação]] <br>
 [Banco de Dados e Linguagem SQL com PostgreSQL](https://www.udemy.com/course/banco-de-dados-sql-postgresql/?couponCode=2021PM25) <br>
 
 [Curso completo de PostgreSQL! Do Básico ao Avançado v2024!](https://www.udemy.com/course/curso-de-postgresql/?couponCode=2021PM25) <br>
