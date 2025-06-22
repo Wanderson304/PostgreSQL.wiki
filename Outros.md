@@ -1,6 +1,7 @@
 **Outros**
 
 [Base de dados de exemplo](https://github.com/pthom/northwind_psql) <br>
+[Base de dados de exemplo II](https://github.com/lerocha/chinook-database?tab=readme-ov-file) <br>
 
 _**Comandos** _<br>
 
