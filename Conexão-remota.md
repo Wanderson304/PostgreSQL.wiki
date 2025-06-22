@@ -28,7 +28,7 @@ Liberar a rede ou IP que vai acessar o banco <br>
 
 ![image](https://github.com/Wanderson304/Postgre/assets/24323230/656f8883-ef4d-4416-8e2f-0aee2a6b3a27) <br>
 
-[[Obs: os dois arquivos estão na pasta cd /var/lib/pgsql/data]] <br> 
+[[Obs: os dois arquivos estão na pasta cd /var/lib/pgsql/17/data]] <br> 
 [[Obs: use libere o acesso para rede 0.0.0.0/0 somente para laboratório]] <br>
 
 [VEJA OS PASSOS AQUI](https://dba.stackexchange.com/questions/83984/connect-to-postgresql-server-fatal-no-pg-hba-conf-entry-for-host) <br>
