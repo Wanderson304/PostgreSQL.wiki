@@ -59,7 +59,11 @@ Nota: A linha Driver = PostgreSQL Unicode refere-se ao nome do driver listado no
 
 Use a ferramenta de linha de comando isql (fornecida pelo pacote unixODBC) para testar a conexão com o DSN configurado. <br>
 
-isql -v ConexaoPostgresDSN seu_usuario sua_senha <br>
+isql -v nome_da_conexao seu_usuario sua_senha <br>
+
+ou
+
+isql -v nome_da_conexao
 
 
 
