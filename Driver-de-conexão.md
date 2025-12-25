@@ -8,7 +8,7 @@ sudo dnf install unixODBC unixODBC-devel postgresql-odbc <br>
 
 2. Verificar a instalação dos drivers <br>
 
-odbcinst -q -d <br>
+vim odbcinst -q -d <br>
 
 Para ver a lista de driver abra o arquivo: <br>
 
