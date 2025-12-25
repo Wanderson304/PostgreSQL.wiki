@@ -2,9 +2,23 @@
 
 Driver OBDC <br>
 
+0 - Habilite o repositório CRB <br>
+
+sudo dnf install -y dnf-plugins-core <br>
+sudo dnf config-manager --set-enabled crb <br>
+
+Confirmar se atualizou <br>
+dnf repolist | grep crb
+
+0 - Atualize o cache dos repositórios <br>
+sudo dnf clean all && sudo dnf makecache <br>
+
 1. Instalar o gerenciador de drivers unixODBC e o driver PostgreSQL <br>
 
 sudo dnf install unixODBC unixODBC-devel postgresql-odbc <br>
+
+Testde de instalação <br>
+odbcinst -j
 
 2. Verificar a instalação dos drivers <br>
 
