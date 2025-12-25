@@ -10,7 +10,9 @@ sudo dnf install unixODBC unixODBC-devel postgresql-odbc <br>
 
 odbcinst -q -d <br>
 
-Para ver a lista de driver abra o arquivo vim etc/odbcinst.ini <br>
+Para ver a lista de driver abra o arquivo: <br>
+
+etc/odbcinst.ini <br>
 
 Você pode obter mais detalhes sobre o driver com: <br>
 Isso mostrará o caminho para os arquivos do driver (Driver e Setup), que serão usados na configuração a seguir.  <br>
