@@ -22,7 +22,7 @@ odbcinst -j
 
 2. Verificar a instalação dos drivers <br>
 
-vim odbcinst -q -d <br>
+odbcinst -q -d <br>
 
 Para ver a lista de driver abra o arquivo: <br>
 
