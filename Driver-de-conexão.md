@@ -2,7 +2,7 @@
 
 Driver OBDC <br>
 
-0 - Habilite o repositório CRB <br>
+Habilite o repositório CRB <br>
 
 sudo dnf install -y dnf-plugins-core <br>
 sudo dnf config-manager --set-enabled crb <br>
