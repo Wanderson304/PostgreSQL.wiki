@@ -10,23 +10,23 @@ sudo dnf config-manager --set-enabled crb <br>
 Confirmar se atualizou <br>
 dnf repolist | grep crb
 
-0 - Atualize o cache dos repositórios <br>
+Atualize o cache dos repositórios <br>
 sudo dnf clean all && sudo dnf makecache <br>
 
-1. Instalar o gerenciador de drivers unixODBC e o driver PostgreSQL <br>
+Instalar o gerenciador de drivers unixODBC e o driver PostgreSQL <br>
 
 sudo dnf install unixODBC unixODBC-devel postgresql-odbc <br>
 
 Testde de instalação <br>
 odbcinst -j
 
-2. Verificar a instalação dos drivers <br>
+Verificar a instalação dos drivers <br>
 
 odbcinst -q -d <br>
 
 Para ver a lista de driver abra o arquivo: <br>
 
-etc/odbcinst.ini <br>
+vim etc/odbcinst.ini <br>
 
 Você pode obter mais detalhes sobre o driver com: <br>
 Isso mostrará o caminho para os arquivos do driver (Driver e Setup), que serão usados na configuração a seguir.  <br>
