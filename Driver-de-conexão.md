@@ -31,7 +31,7 @@ vim etc/odbcinst.ini <br>
 Você pode obter mais detalhes sobre o driver com: <br>
 Isso mostrará o caminho para os arquivos do driver (Driver e Setup), que serão usados na configuração a seguir.  <br>
 
-odbcinst -q -d -n 'PostgreSQL Unicode' <br>
+odbcinst -q -d -n 'Nome_do_driver' <br>
 
 3. Configurar o arquivo odbc.ini (DSN do usuário/sistema)  <br>
 
